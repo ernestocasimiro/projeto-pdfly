@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7A2DF9" />
+    <meta
+      name="description"
+      content="PDFly — AI-powered platform to merge, split, compress, convert, and chat with PDFs. Fast, secure, multilingual, with freemium and premium tools."
+    />
+    <title>PDFly — AI-Powered PDF Platform</title>
+    <style>
+      /* Minimal critical styles so the static fallback looks presentable */
+      :root{--bg:#f8fafc;--brand1:#1C1F4A;--brand2:#7A2DF9;--muted:#6b7280}
+      body{margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:#0f172a}
+      .container{max-width:1024px;margin:0 auto;padding:32px}
+      header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+      .logo{display:flex;align-items:center;gap:10px;font-weight:700}
+      .hero{display:flex;gap:40px;align-items:center;padding:40px 0}
+      .hero h1{font-size:40px;margin:0;background:linear-gradient(135deg,var(--brand1),var(--brand2));-webkit-background-clip:text;color:transparent}
+      .btn{display:inline-block;padding:10px 16px;border-radius:8px;color:#fff;background:linear-gradient(90deg,var(--brand2),#4a1fcf);text-decoration:none}
+      .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px}
+      .card{background:#fff;border-radius:12px;padding:14px;border:1px solid #e6edf3}
+      footer{margin-top:40px;padding:24px 0;color:var(--muted)}
+    </style>
+  </head>
+
+  <body>
+    <div id="root">
+      <div class="container">
+        <header>
+          <div class="logo">
+            <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#1C1F4A"/><stop offset="100%" stop-color="#7A2DF9"/></linearGradient></defs><path fill="url(#g)" d="M8 14c0-3 3-6 6-6h26l10 10v28c0 3-3 6-6 6H14c-3 0-6-3-6-6V14z"/></svg>
+            <span>PDFly</span>
+          </div>
+          <nav>
+            <a href="/tools" style="margin-right:16px;color:var(--muted);text-decoration:none">Tools</a>
+            <a href="/premium" style="margin-right:16px;color:var(--muted);text-decoration:none">Premium</a>
+            <a href="/dashboard" style="color:var(--muted);text-decoration:none">Dashboard</a>
+          </nav>
+        </header>
+
+        <main class="hero">
+          <div style="flex:1">
+            <h1>Smarter PDFs. Instantly.</h1>
+            <p style="color:var(--muted);margin-top:12px;max-width:520px">AI-powered tools to merge, split, compress, convert, sign, and chat with your documents — fast, secure, and multilingual.</p>
+            <div style="margin-top:18px">
+              <a class="btn" href="/tools">Try free tools</a>
+              <a class="btn" href="/premium" style="margin-left:10px;background:transparent;color:var(--brand2);border:1px solid rgba(122,45,249,0.12)">Go Premium — $2.99/mo</a>
+            </div>
+            <p style="color:var(--muted);font-size:12px;margin-top:8px">Encrypted uploads. Files auto-delete after 24h.</p>
+          </div>
+          <div style="width:360px">
+            <div style="background:#fff;border-radius:16px;padding:18px;border:1px solid #e6edf3">
+              <strong style="display:block">Free Tools</strong>
+              <div class="card-grid">
+                <div class="card">Merge PDFs</div>
+                <div class="card">Split PDFs</div>
+                <div class="card">Compress PDF</div>
+                <div class="card">Convert to/from PDF</div>
+                <div class="card">Rotate & Organize</div>
+                <div class="card">Protect with password</div>
+                <div class="card">Basic OCR</div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <section style="margin-top:24px">
+          <div style="background:linear-gradient(135deg,#1C1F4A,#7A2DF9);padding:1px;border-radius:20px">
+            <div style="background:rgba(255,255,255,0.95);border-radius:18px;padding:18px">
+              <h3 style="margin:0">Premium Suite</h3>
+              <p style="color:var(--muted);margin-top:6px">Unlock AI proofreading, Smart Chat with documents, advanced converters, legal eSignature, and more.</p>
+              <a class="btn" href="/premium" style="margin-top:12px;display:inline-block">See Premium</a>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          © PDFly — Beta. <span style="margin-left:8px">Privacy • Terms • Cookies</span>
+        </footer>
+      </div>
+    </div>
+
+    <noscript>
+      <div style="padding:20px;background:#fff;border-top:1px solid #eee;text-align:center">JavaScript is required to use PDFly fully. The static preview shows basic info.</div>
+    </noscript>
+
+    <script type="module" src="/client/App.tsx"></script>
+  </body>
+</html>
